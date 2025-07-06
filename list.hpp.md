@@ -40,3 +40,12 @@
 - **`bool empty()`**
   - 作用：返回链表是否为空。
   - 时间复杂度： $O(1)$。
+- **`void sort()`**
+  - 作用：为链表排序。
+  - 时间复杂度： $O(n\log n)$
+- **`void sort(iterator b,iterator e)`**
+  - 作用：为链表中两正向迭代器 `b`，`e` 所包括的区域 $[b,e)$ 排序。
+  - 时间复杂度： $O(n\log n)$。
+- **`void sort(reverse_iterator b,reverse_iterator e)`**
+  - 作用：为链表中两反向迭代器 `b`，`e` 所包括的区域 $[b,e)$ 排序。
+  - 时间复杂度： $O(n\log n)$。
