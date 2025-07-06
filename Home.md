@@ -1,4 +1,4 @@
-# COB<Standard Template Library>
+# COB\<Standard Template Library\>
 ## Welcome to the COB-STL wiki!
 
 This is a template library of data structures.
