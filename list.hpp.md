@@ -49,3 +49,33 @@
 - **`void sort(reverse_iterator b,reverse_iterator e)`**
   - 作用：为链表中两反向迭代器 `b`，`e` 所包括的区域 $[b,e)$ 排序。
   - 时间复杂度： $O(n\log n)$。
+- **`void merge(list& oth)`**
+  - 作用：合并两个*有序* 链表，并将另一个链表清空。
+  - 时间复杂度： $O(n)$。
+- **`void reverse()`**
+  - 作用：将链表顺序颠倒。
+  - 时间复杂度： $O(n)$。
+- **`void reverse(auto b,auto e)`**
+  - 作用：将 $[b,e)$ 范围内的部分顺序颠倒。
+  - 时间复杂度： $O(n)$。
+- **`list split(iterator it)`**
+  - 作用：将正向迭代器 `it` 之后（包括 `it`）的元素分裂出来，形成一个新链表。
+  - 时间复杂度： $O(n)$。
+- **`void unique()`**
+  - 作用：删除*有序* 链表中重复元素。
+  - 时间复杂度： $O(n)$。
+- **`void swap(list& oth)`**
+  - 作用：交换两个链表内容。
+  - 时间复杂度： $O(n)$。
+- **`size_t remove(T v)`**
+  - 作用：删除链表中所有值为 $v$ 的元素并返回删除元素个数。
+  - 时间复杂度： $O(n)$。
+- **`size_t remove_if(std::function<bool(T)> cmp)`**
+  - 作用：删除所有符合条件的元素。
+  - 时间复杂度： $O(n)$。
+- **`void merge_front(list& oth)`**
+  - 作用：将另一链表合并到当前链表前面，并清空另一链表。
+  - 时间复杂度： $O(1)$。
+- **`void merge_back(list& oth)`**
+  - 作用：将另一链表合并到当前链表后面，并清空另一链表。
+  - 时间复杂度： $O(1)$。
